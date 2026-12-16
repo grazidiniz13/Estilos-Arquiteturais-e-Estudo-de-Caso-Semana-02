@@ -6,7 +6,6 @@ Estudo de caso teórico e de modelagem (100% conceitual, sem código) analisando
 
 * `README.md`: Visão geral do projeto, resumo das decisões arquiteturais e reflexão.
 * `docs/docs-estudo-de-caso.pdf`: Documentação completa e detalhada da análise dos 3 sistemas e justificativas.
-* `slides/`: Apresentação em PDF utilizada na defesa oral em sala.
 * `diagramas/diagrama-jogo-multiplayer.pdf`: Diagrama visual de alto nível mostrando a comunicação do **Jogo Multiplayer** (bônus).
 
 ---
